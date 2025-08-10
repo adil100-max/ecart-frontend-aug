@@ -1,0 +1,20 @@
+.card{
+    width: 200px;
+    height: 520px;
+    background-color: rgba(0, 0, 0, 0.121)
+}
+.card:hover{
+    box-shadow:2px 3px 5px 4px black
+}
+.card  img{
+    width: 100%;
+    height: 250px;
+    padding: 20px;
+    transform: 25
+}
+.card img:hover{
+    transform: scale(1.1);
+    transition: 3s;
+
+
+}
